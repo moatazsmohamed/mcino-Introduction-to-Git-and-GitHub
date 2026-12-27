@@ -14,3 +14,7 @@ Output
 ```
 
 _© 2023 XYZ, Inc._
+
+## Coursework context
+
+A learning exercise in Git/GitHub and simple interest calculation. Verify sample inputs against the formula and preserve the original course attribution and license. Not a production finance tool.
